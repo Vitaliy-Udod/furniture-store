@@ -1,0 +1,14 @@
+.button_plus {
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.button_plus:hover {
+  transform: scale(1.1);
+}

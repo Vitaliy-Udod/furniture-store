@@ -1,0 +1,14 @@
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo__img {
+  height: 40px;
+}
+
+.logo__text {
+  font-size: 28px;
+  font-weight: 600;
+}
