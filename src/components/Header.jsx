@@ -1,7 +1,8 @@
 import { useState } from "react";
-import Logo from "./UI/Logo/Logo";
 import { useSelector } from "react-redux";
 import { NavLink } from "react-router";
+
+import Logo from "./UI/Logo/Logo";
 
 export default function Header() {
   const cartItems = useSelector((state) => state.cartItems.cartItems);

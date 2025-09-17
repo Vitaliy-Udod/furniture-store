@@ -1,6 +1,7 @@
 import { useDispatch } from "react-redux";
 import { Link } from "react-router";
 import { clearCart } from "../store/cartItemsSlice";
+
 import MainButton from "./UI/MainButton/MainButton";
 
 export default function OrderModulWindow() {

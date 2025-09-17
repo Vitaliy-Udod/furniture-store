@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Route, Routes } from "react-router";
+
 import CartPage from "./pages/CartPage";
 import HomePage from "./pages/HomePage";
 import AboutUs from "./pages/AboutUsPage";

@@ -1,12 +1,15 @@
 import { createAsyncThunk, createSlice } from "@reduxjs/toolkit";
 import axios from "axios";
 
-export const fetchItems = createAsyncThunk("items/fetchItems", async () => {
-  const responce = await axios.get(
-    "https://6887891e071f195ca9812fe2.mockapi.io/items"
-  );
-  return responce.data;
-});
+export const fetchItems = createAsyncThunk(
+  "items/fetchItems",
+  async (params) => {
+    const responce = await axios.get(
+      `https://6887891e071f195ca9812fe2.mockapi.io/items${params}`
+    );
+    return responce.data;
+  }
+);
 
 const initialState = {
   items: [],
